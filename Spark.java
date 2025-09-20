@@ -6,5 +6,8 @@ public class Spark {
     public void pyment(){
         System.out.println("m1");
     }
-    
+    public void notifyuser(){
+        System.out.println("hello user");
+
+    }
 }
